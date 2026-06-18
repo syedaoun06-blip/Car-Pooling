@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "288962676300",
+    "project_id": "carpooling-app-c2dd6",
+    "storage_bucket": "carpooling-app-c2dd6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288962676300:android:c1737f621c9334db0916e9",
+        "android_client_info": {
+          "package_name": "com.aoun.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb-GIcwJkANT_VRS3q1QfqcofofmDs-x8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

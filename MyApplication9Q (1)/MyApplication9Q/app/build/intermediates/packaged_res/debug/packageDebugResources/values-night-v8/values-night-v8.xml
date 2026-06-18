@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:ns1="http://schemas.android.com/tools">
-    <style name="Base.Theme.MyApplication" parent="Theme.Material3.Light.NoActionBar">
-        
-        
-        <item name="android:forceDarkAllowed" ns1:targetApi="q">false</item>
-        <item name="android:windowAnimationStyle">@style/CustomActivityAnimation</item>
-    </style>
-</resources>

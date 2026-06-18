@@ -1,3 +1,0 @@
-com.aoun.myapplication.test
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme
