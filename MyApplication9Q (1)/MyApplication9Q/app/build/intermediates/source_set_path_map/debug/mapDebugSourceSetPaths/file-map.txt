@@ -1,0 +1,48 @@
+com.aoun.myapplication.app-jetified-play-services-basement-18.4.0-0 C:\Users\User\.gradle\caches\9.2.1\transforms\07b25ff8b98e33b514f3a670aa57d73e\workspace\transformed\jetified-play-services-basement-18.4.0\res
+com.aoun.myapplication.app-lifecycle-livedata-2.6.2-1 C:\Users\User\.gradle\caches\9.2.1\transforms\165cb2731c153ff9fb44764c6a1ff019\workspace\transformed\lifecycle-livedata-2.6.2\res
+com.aoun.myapplication.app-jetified-emoji2-views-helper-1.3.0-2 C:\Users\User\.gradle\caches\9.2.1\transforms\178d7167c05c49f091370e914ea2538c\workspace\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.aoun.myapplication.app-jetified-credentials-1.2.0-rc01-3 C:\Users\User\.gradle\caches\9.2.1\transforms\25a99c7fcb5309727200811b0a11735e\workspace\transformed\jetified-credentials-1.2.0-rc01\res
+com.aoun.myapplication.app-jetified-credentials-play-services-auth-1.2.0-rc01-4 C:\Users\User\.gradle\caches\9.2.1\transforms\35b7184b9efbf7b843a12ec15ccf3df2\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\res
+com.aoun.myapplication.app-material-1.12.0-5 C:\Users\User\.gradle\caches\9.2.1\transforms\3ae4fa56d961f2682f413a86a192c032\workspace\transformed\material-1.12.0\res
+com.aoun.myapplication.app-core-1.15.0-6 C:\Users\User\.gradle\caches\9.2.1\transforms\3fae208dd6e3e6e59a0f184e80d43364\workspace\transformed\core-1.15.0\res
+com.aoun.myapplication.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-7 C:\Users\User\.gradle\caches\9.2.1\transforms\50bd512cc4d0cc9325b59448e4715bd6\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.aoun.myapplication.app-coordinatorlayout-1.1.0-8 C:\Users\User\.gradle\caches\9.2.1\transforms\50ca9ccebe0c5ab651ce5647b9f0cc37\workspace\transformed\coordinatorlayout-1.1.0\res
+com.aoun.myapplication.app-jetified-tracing-1.2.0-9 C:\Users\User\.gradle\caches\9.2.1\transforms\5231f479d95c7db99d4b4f914ca8d439\workspace\transformed\jetified-tracing-1.2.0\res
+com.aoun.myapplication.app-jetified-savedstate-1.2.1-10 C:\Users\User\.gradle\caches\9.2.1\transforms\5ab00ae4d894480c050707798715ac42\workspace\transformed\jetified-savedstate-1.2.1\res
+com.aoun.myapplication.app-lifecycle-viewmodel-2.6.2-11 C:\Users\User\.gradle\caches\9.2.1\transforms\5c8a30228705bb3ef133a9db18c938be\workspace\transformed\lifecycle-viewmodel-2.6.2\res
+com.aoun.myapplication.app-transition-1.5.0-12 C:\Users\User\.gradle\caches\9.2.1\transforms\5eee948f731c60c98431aa71ecba4bc7\workspace\transformed\transition-1.5.0\res
+com.aoun.myapplication.app-jetified-ads-adservices-java-1.0.0-beta05-13 C:\Users\User\.gradle\caches\9.2.1\transforms\65a3127e9965c702fb943f2ba74934ab\workspace\transformed\jetified-ads-adservices-java-1.0.0-beta05\res
+com.aoun.myapplication.app-jetified-startup-runtime-1.1.1-14 C:\Users\User\.gradle\caches\9.2.1\transforms\6ef1475a5fca3f3c4f122e8db4bfa4a5\workspace\transformed\jetified-startup-runtime-1.1.1\res
+com.aoun.myapplication.app-drawerlayout-1.1.1-15 C:\Users\User\.gradle\caches\9.2.1\transforms\71dc1e4d0b774a8b616d7c22cb73e8b6\workspace\transformed\drawerlayout-1.1.1\res
+com.aoun.myapplication.app-constraintlayout-2.2.0-16 C:\Users\User\.gradle\caches\9.2.1\transforms\75506e63d4558e47b17c7d9aaded1b26\workspace\transformed\constraintlayout-2.2.0\res
+com.aoun.myapplication.app-jetified-activity-1.9.3-17 C:\Users\User\.gradle\caches\9.2.1\transforms\76198a3e7113f9005284a3f60e72e142\workspace\transformed\jetified-activity-1.9.3\res
+com.aoun.myapplication.app-jetified-play-services-base-18.5.0-18 C:\Users\User\.gradle\caches\9.2.1\transforms\85a0c3ae411fe7f9599d2b762268cf82\workspace\transformed\jetified-play-services-base-18.5.0\res
+com.aoun.myapplication.app-fragment-1.5.4-19 C:\Users\User\.gradle\caches\9.2.1\transforms\872735e0a1fc0dfc6f160d12b412190b\workspace\transformed\fragment-1.5.4\res
+com.aoun.myapplication.app-lifecycle-runtime-2.6.2-20 C:\Users\User\.gradle\caches\9.2.1\transforms\89ff3e1851896ecad60bbba4087613c1\workspace\transformed\lifecycle-runtime-2.6.2\res
+com.aoun.myapplication.app-jetified-profileinstaller-1.4.0-21 C:\Users\User\.gradle\caches\9.2.1\transforms\8b9bcc185c44c86449b1aefe36f664e6\workspace\transformed\jetified-profileinstaller-1.4.0\res
+com.aoun.myapplication.app-appcompat-1.7.0-22 C:\Users\User\.gradle\caches\9.2.1\transforms\9360757aa514ebd9d8b57e5d354733c4\workspace\transformed\appcompat-1.7.0\res
+com.aoun.myapplication.app-jetified-appcompat-resources-1.7.0-23 C:\Users\User\.gradle\caches\9.2.1\transforms\9574eca91163687bbaed6e3f6c5dc1ee\workspace\transformed\jetified-appcompat-resources-1.7.0\res
+com.aoun.myapplication.app-jetified-play-services-auth-20.7.0-24 C:\Users\User\.gradle\caches\9.2.1\transforms\a12df2aadd2643b3d84881f9b0e8c78e\workspace\transformed\jetified-play-services-auth-20.7.0\res
+com.aoun.myapplication.app-jetified-annotation-experimental-1.4.1-25 C:\Users\User\.gradle\caches\9.2.1\transforms\a5709acabb1dcbddbda0c589173b1261\workspace\transformed\jetified-annotation-experimental-1.4.1\res
+com.aoun.myapplication.app-jetified-lifecycle-process-2.6.2-26 C:\Users\User\.gradle\caches\9.2.1\transforms\b5431158a7ffb6cb1cc4d6a638e6bdcc\workspace\transformed\jetified-lifecycle-process-2.6.2\res
+com.aoun.myapplication.app-browser-1.4.0-27 C:\Users\User\.gradle\caches\9.2.1\transforms\b9aa1eddd960820e16b04e9b79d50451\workspace\transformed\browser-1.4.0\res
+com.aoun.myapplication.app-jetified-core-common-2.0.3-28 C:\Users\User\.gradle\caches\9.2.1\transforms\bdb47e75e64c090b9490f8e0862f74cb\workspace\transformed\jetified-core-common-2.0.3\res
+com.aoun.myapplication.app-lifecycle-livedata-core-2.6.2-29 C:\Users\User\.gradle\caches\9.2.1\transforms\bf3c24fa7f94fb5a45698f82e034c0ea\workspace\transformed\lifecycle-livedata-core-2.6.2\res
+com.aoun.myapplication.app-jetified-firebase-common-21.0.0-30 C:\Users\User\.gradle\caches\9.2.1\transforms\c0e822c4f6c105bc6339787f7a693e9e\workspace\transformed\jetified-firebase-common-21.0.0\res
+com.aoun.myapplication.app-recyclerview-1.1.0-31 C:\Users\User\.gradle\caches\9.2.1\transforms\c2a6942d380f35ffad0dafc8619bbdc3\workspace\transformed\recyclerview-1.1.0\res
+com.aoun.myapplication.app-jetified-viewpager2-1.0.0-32 C:\Users\User\.gradle\caches\9.2.1\transforms\c635d4b8c714e721476857a55fdcb026\workspace\transformed\jetified-viewpager2-1.0.0\res
+com.aoun.myapplication.app-jetified-play-services-measurement-api-22.1.2-33 C:\Users\User\.gradle\caches\9.2.1\transforms\d03a1d03df62b4c074e7691832972b44\workspace\transformed\jetified-play-services-measurement-api-22.1.2\res
+com.aoun.myapplication.app-jetified-emoji2-1.3.0-34 C:\Users\User\.gradle\caches\9.2.1\transforms\d451711266299243f1606c22de1d9f62\workspace\transformed\jetified-emoji2-1.3.0\res
+com.aoun.myapplication.app-jetified-ads-adservices-1.0.0-beta05-35 C:\Users\User\.gradle\caches\9.2.1\transforms\dc0ccee727a52f79b5d1fed4a5a395ed\workspace\transformed\jetified-ads-adservices-1.0.0-beta05\res
+com.aoun.myapplication.app-core-runtime-2.2.0-36 C:\Users\User\.gradle\caches\9.2.1\transforms\ddf65263e461c2d19461602f58037a30\workspace\transformed\core-runtime-2.2.0\res
+com.aoun.myapplication.app-jetified-glide-4.16.0-37 C:\Users\User\.gradle\caches\9.2.1\transforms\de83ddeaa068124f3080456c422b57a9\workspace\transformed\jetified-glide-4.16.0\res
+com.aoun.myapplication.app-jetified-core-ktx-1.15.0-38 C:\Users\User\.gradle\caches\9.2.1\transforms\eea4c3ad9784c727d108947c0cd76b8d\workspace\transformed\jetified-core-ktx-1.15.0\res
+com.aoun.myapplication.app-cardview-1.0.0-39 C:\Users\User\.gradle\caches\9.2.1\transforms\eea9f0a78988fdda1392f09790c65f0d\workspace\transformed\cardview-1.0.0\res
+com.aoun.myapplication.app-pngs-40 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\build\generated\res\pngs\debug
+com.aoun.myapplication.app-res-41 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\build\generated\res\processDebugGoogleServices
+com.aoun.myapplication.app-resValues-42 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\build\generated\res\resValues\debug
+com.aoun.myapplication.app-packageDebugResources-43 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.aoun.myapplication.app-packageDebugResources-44 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.aoun.myapplication.app-debug-45 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.aoun.myapplication.app-debug-46 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\src\debug\res
+com.aoun.myapplication.app-main-47 C:\Users\User\Downloads\MyApplication9Q (1)\MyApplication9Q\app\src\main\res

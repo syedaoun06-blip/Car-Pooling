@@ -1,0 +1,6 @@
+com.aoun.myapplication.test.app-androidTest-0 C:\Haseeb_Ali_Data\4th Semester\Mobile Application Development\Project (Ride Sharing App)\MyApplication9Q\app\build\generated\res\resValues\androidTest\debug
+com.aoun.myapplication.test.app-mergeDebugAndroidTestResources-1 C:\Haseeb_Ali_Data\4th Semester\Mobile Application Development\Project (Ride Sharing App)\MyApplication9Q\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.aoun.myapplication.test.app-mergeDebugAndroidTestResources-2 C:\Haseeb_Ali_Data\4th Semester\Mobile Application Development\Project (Ride Sharing App)\MyApplication9Q\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.aoun.myapplication.test.app-debugAndroidTest-3 C:\Haseeb_Ali_Data\4th Semester\Mobile Application Development\Project (Ride Sharing App)\MyApplication9Q\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+com.aoun.myapplication.test.app-jetified-tracing-1.2.0-4 C:\Users\User\.gradle\caches\9.2.1\transforms\5231f479d95c7db99d4b4f914ca8d439\workspace\transformed\jetified-tracing-1.2.0\res
+com.aoun.myapplication.test.app-jetified-core-1.6.1-5 C:\Users\User\.gradle\caches\9.2.1\transforms\62b09d7f8747e077e74c28ce77e842ff\workspace\transformed\jetified-core-1.6.1\res

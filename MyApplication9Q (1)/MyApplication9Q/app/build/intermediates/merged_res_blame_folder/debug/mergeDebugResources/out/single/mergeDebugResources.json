@@ -1,0 +1,278 @@
+[
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_chat.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_login.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_email.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/xml_data_extraction_rules.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_messages.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_messages.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_person.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_status_success_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/status_success_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_item_ride.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/item_ride.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_save_fuel.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_save_fuel.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_onboarding_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/onboarding_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_home_header_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/home_header_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_dot_active.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/dot_active.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_chat_bubble_sent_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/chat_bubble_sent_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/xml_backup_rules.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_lock.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_dot_inactive.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/dot_inactive.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_home.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_ride_details.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_ride_details.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/anim_slide_out_right.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_edit_profile.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_dialog_logout_confirm.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/dialog_logout_confirm.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_location.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_google.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_google.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_home.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_card_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_back.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/anim_slide_out_left.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/anim_slide_in_left.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_calendar.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_time.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_time.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_search.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_camera.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_signup.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_item_chat_bubble_sent.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/item_chat_bubble_sent.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_status_error_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/status_error_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_available_rides.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_available_rides.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_item_onboarding.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/item_onboarding.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_car.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_car.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.aoun.myapplication.app-main-47:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_my_rides.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_my_rides.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_chat_bubble_received_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/chat_bubble_received_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_item_chat_list.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/item_chat_list.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_safe_verified.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_safe_verified.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_main.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_item_chat_bubble_received.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/item_chat_bubble_received.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_google_btn_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/google_btn_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_edit_text_bg.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/edit_text_bg.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_chat.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_chat.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_messages_list.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_messages_list.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_forgot_password.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_profile.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_activity_post_ride.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/activity_post_ride.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_share_rides.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_share_rides.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/layout_item_available_ride.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/layout/item_available_ride.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/anim_slide_in_right.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.aoun.myapplication.app-debug-45:/drawable_ic_post_ride.xml.flat",
+        "source": "com.aoun.myapplication.app-main-47:/drawable/ic_post_ride.xml"
+    }
+]
